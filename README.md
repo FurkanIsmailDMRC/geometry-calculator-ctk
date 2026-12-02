@@ -14,6 +14,13 @@ A modern desktop geometry simulator built with Python and **CustomTkinter**, fea
 
 ---
 
+## Screenshots 📸
+| Main Screen / Square | Triangle Calculation (Heron) |
+| :---: | :---: |
+| ![Main Screen](screenshots/main.png) | ![Triangle Screen](screenshots/triangle.png) |
+
+---
+
 ## Requirements 📦
 Make sure you have Python installed, then install the required CustomTkinter library:
 
